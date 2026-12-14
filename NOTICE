@@ -1,0 +1,20 @@
+goblade-icon-sets is distributed under MIT AND ISC AND CC-BY-4.0.
+The Go code is MIT-licensed (LICENSE). The PHP wrappers use MIT.
+The original artwork terms and pinned sources follow.
+
+- blade-ui-kit/blade-heroicons 2.7.0 (Heroicons 2.2.0). Artwork: MIT. See heroicons/NOTICE and heroicons/LICENSES/.
+- mallardduck/blade-lucide-icons 2.0.38 (Lucide 1.66.0). Artwork: ISC and MIT. See lucide/NOTICE and lucide/LICENSES/.
+- mallardduck/blade-lucide-icons 2.0.58 (Lucide Lab 0.2.0). Artwork: ISC. See lucidelab/NOTICE and lucidelab/LICENSES/.
+- codeat3/blade-phosphor-icons 2.4.0 (Phosphor Icons 2.1.1). Artwork: MIT. See phosphor/NOTICE and phosphor/LICENSES/.
+- secondnetwork/blade-tabler-icons v3.54.0 (Tabler Icons 3.54.0). Artwork: MIT. See tabler/NOTICE and tabler/LICENSES/.
+- davidhsianturi/blade-bootstrap-icons v2.2.0 (Bootstrap Icons 1.13.1). Artwork: MIT. See bootstrapicons/NOTICE and bootstrapicons/LICENSES/.
+- brunocfalcao/blade-feather-icons v6.0.4 (Feather 4.29.2). Artwork: MIT. See feather/NOTICE and feather/LICENSES/.
+- owenvoke/blade-fontawesome v3.3.1 (Font Awesome Free 7.3.1). Artwork: CC-BY-4.0. See fa/NOTICE and fa/LICENSES/.
+
+Font Awesome Free artwork is by Fonticons, Inc. The pinned PHP wrapper
+adds fill="currentColor" to the SVG root. The copied files preserve its
+changes and the original SVG attribution comments. See fa/NOTICE for
+credits, upstream links, and the retained older versions.
+
+See LICENSES/ISC.txt and LICENSES/CC-BY-4.0.txt for the root licence texts,
+and sets.toml for the full provenance.

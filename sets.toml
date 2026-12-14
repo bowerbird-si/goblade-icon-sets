@@ -1,0 +1,193 @@
+# The PHP release commit, archive checksum, and original asset licence are reviewed together.
+[twin]
+repository = "https://github.com/bowerbird-si/oxblade-icon-sets"
+commit = "2f7aa66164d9f10a6c88dc0f7e23cf154b9497aa"
+
+[heroicons]
+directory = "heroicons"
+twin_crate = "oxblade-heroicons"
+prefix = "heroicon"
+package = "blade-ui-kit/blade-heroicons"
+tag = "2.7.0"
+repo = "driesvints/blade-heroicons"
+commit = "66fa8ba09dba12e0cdb410b8cb94f3b890eca440"
+archive_sha256 = "d09b2c7ab06a3ef092d009749b8de1f253f72eaf2e26676dee955a2aaecd3e70"
+roots = ["resources/svg"]
+count = 1288
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "c2a2aaefbcf037994622c957747560fa09a3585b9cde8f32ba658ab56d8787cd"
+artwork = "Heroicons 2.2.0"
+artwork_repo = "tailwindlabs/heroicons"
+artwork_commit = "0435d4ca364a608cc75e2f8683d374e55abbae26"
+artwork_sha256 = "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+licenses = ["MIT"]
+
+[lucide]
+directory = "lucide"
+twin_crate = "oxblade-lucide"
+prefix = "lucide"
+package = "mallardduck/blade-lucide-icons"
+tag = "2.0.38"
+repo = "mallardduck/blade-lucide-icons"
+commit = "f2e8884db38d1210751bb9d8c08271563bfc51a5"
+archive_sha256 = "e17767d0215bcae55e9716cef2f45cf010368f2daf46e32880e486604be5bdaf"
+roots = ["resources/svg/icons"]
+count = 2283
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "0542258dba7d87702049db7f12d6759473ab5a06eaf764d8b4fcf37188650926"
+artwork = "Lucide 1.66.0"
+artwork_repo = "lucide-icons/lucide"
+artwork_commit = "a630cec77eac6568b989e87e4947a8bfe45caacd"
+artwork_sha256 = "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+licenses = ["ISC", "MIT"]
+
+[phosphor]
+directory = "phosphor"
+twin_crate = "oxblade-phosphor"
+prefix = "phosphor"
+package = "codeat3/blade-phosphor-icons"
+tag = "2.4.0"
+repo = "codeat3/blade-phosphor-icons"
+commit = "39a40c44908729d20f03f9903f4abcc165b1b02b"
+archive_sha256 = "7fcf635b85ba1a6ecdb883dd66b55ef219a6ab8e950564c35a103222e2499beb"
+roots = ["resources/svg"]
+count = 9072
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "f5234535627af19c4ab7bc325c19628a031c6655b90153a2569e59c7222e08d6"
+artwork = "Phosphor Icons 2.1.1"
+artwork_repo = "phosphor-icons/core"
+artwork_commit = "7790ae563ef83ac36094b15b5e109d89fef09337"
+artwork_sha256 = "b5b1f1da112d18ea2147decfd48ddc1bf2b5aeb6c265381579340e95b15a2bb2"
+licenses = ["MIT"]
+
+[tabler]
+directory = "tabler"
+twin_crate = "oxblade-tabler"
+prefix = "tabler"
+package = "secondnetwork/blade-tabler-icons"
+tag = "v3.54.0"
+repo = "secondnetwork/blade-tabler-icons"
+commit = "9dbf648331d285b2780b033f5eb6db74936ccbb4"
+archive_sha256 = "50846e3c4517fc284eea94c56178ec9822c25e6dc8ffe2586fc624215b311832"
+roots = ["resources/svg"]
+count = 7659
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "2280703e15827d860134cffd0e1e8861e8dcbf0452ae00ab06d5e301aa19df6e"
+artwork = "Tabler Icons 3.54.0"
+artwork_repo = "tabler/tabler-icons"
+artwork_commit = "b017fb60d39cdbbbac76cf318feb8b91cd9452df"
+artwork_sha256 = "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db"
+artwork_build = "@tabler/icons@3.54.0 (npm)"
+artwork_notes = "Includes 22 legacy SVG files retained by blade-tabler-icons from earlier Tabler releases."
+licenses = ["MIT"]
+
+[bootstrap-icons]
+directory = "bootstrapicons"
+twin_crate = "oxblade-bootstrap-icons"
+prefix = "bi"
+package = "davidhsianturi/blade-bootstrap-icons"
+tag = "v2.2.0"
+repo = "davidhsianturi/blade-bootstrap-icons"
+commit = "6b6729e90e36c38e2c2f6bc557bba99c93a03db7"
+archive_sha256 = "c51678d39c887c742d276b532f3105c816a39b9116612ada8094bfacefb9b936"
+roots = ["resources/svg"]
+count = 2078
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "55d5be67bcc02ae02f93ce0052c95cb9a28e6e7b2f13e8aead977c4e161bbd92"
+artwork = "Bootstrap Icons 1.13.1"
+artwork_repo = "twbs/icons"
+artwork_commit = "ce0e49dd063243118a115f17ad1fe1fe7576d552"
+artwork_sha256 = "0fb3e11bd57e896c5a512afd64864d28a37de45d19835016c87ca1ad19ead969"
+licenses = ["MIT"]
+
+[feather-icons]
+directory = "feather"
+twin_crate = "oxblade-feather"
+prefix = "feathericon"
+package = "brunocfalcao/blade-feather-icons"
+tag = "v6.0.4"
+repo = "brunocfalcao/blade-feather-icons"
+commit = "feec0b6bb4a4b57c0ec7f4614ab20573d4b8b338"
+archive_sha256 = "264715d28e4b1753597cc101653423695ca2d4add32e59782285d7c73fa7e6ca"
+roots = ["resources/svg"]
+count = 286
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "842a9b15616e50621f78e8c9797ad2e6c5a93f44438f66a8d14921b059ae3180"
+artwork = "Feather 4.29.2"
+artwork_repo = "feathericons/feather"
+artwork_commit = "1b002399e8758fb2bccea4d07312dc9e0f43dcb8"
+artwork_sha256 = "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee"
+artwork_build = "feather-icons@4.29.2 (npm)"
+artwork_notes = "The PHP release omits the upstream table icon."
+licenses = ["MIT"]
+
+[fa]
+directory = "fa"
+twin_crate = "oxblade-fa"
+package = "owenvoke/blade-fontawesome"
+tag = "v3.3.1"
+repo = "owenvoke/blade-fontawesome"
+commit = "e1f679a1da22e75bdad9fe19865c3b0bff83c5e3"
+archive_sha256 = "29b3d39d4987714aecc064ccf338f18bef3665bc1f65f21ecc1d9d02cdcb38d6"
+roots = ["resources/svg"]
+count = 2888
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "331f5d8dbce38c29a4c7194e5d92ba888f827607bafca8c3bcd868d6203a9c12"
+artwork = "Font Awesome Free 7.3.1"
+artwork_repo = "FortAwesome/Font-Awesome"
+artwork_commit = "14c65a3747d0f3b751f15831fc719236aea8729d"
+artwork_license = "LICENSE.txt"
+artwork_sha256 = "20c6f40715a567c97b80f6944beb8bb325835cab47ea7dcab89ee3b8e077eced"
+artwork_notes = 'The PHP wrapper adds fill="currentColor" to the upstream SVG root. It retains solid/vector-square (6.7.2), regular/notdef (6.1.2), brands/tripadvisor (5.15.3), brands/penny-arcade and brands/acquisitions-incorporated (5.15.4). Our copy preserves each PHP SVG and its attribution comment.'
+legalcode_sha256 = "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+licenses = ["CC-BY-4.0"]
+attribution_comments = [
+    '<!-- Font Awesome Free 5.15.3 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) -->',
+    '<!-- Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) -->',
+    '<!--! Font Awesome Free 6.1.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. -->',
+    '<!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. -->',
+    '<!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->',
+]
+
+[[fa.parts]]
+directory = "solid"
+name = "fa-solid"
+prefix = "fas"
+count = 2002
+
+[[fa.parts]]
+directory = "regular"
+name = "fa-regular"
+prefix = "far"
+count = 274
+
+[[fa.parts]]
+directory = "brands"
+name = "fa-brands"
+prefix = "fab"
+count = 612
+
+[lucide-lab]
+directory = "lucidelab"
+twin_crate = "oxblade-lucide-lab"
+prefix = "lucidelab"
+package = "mallardduck/blade-lucide-icons"
+tag = "2.0.58"
+repo = "mallardduck/blade-lucide-icons"
+commit = "d95cb27bbad1a0c3c4be6ccd1f482a43cba3bbf4"
+archive_sha256 = "f7c5cff881e9e0cbd0e9d3e64b9c35742de4c62f174e722e73093e213375abed"
+roots = ["resources/svg/lab"]
+count = 393
+wrapper_license = "LICENSE.md"
+wrapper_sha256 = "0542258dba7d87702049db7f12d6759473ab5a06eaf764d8b4fcf37188650926"
+artwork = "Lucide Lab 0.2.0"
+artwork_repo = "lucide-icons/lucide"
+artwork_commit = "63ca41480af7e4a76d8d3484b9f61fcf96d90f9a"
+artwork_sha256 = "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+artwork_notes = "Only the Lab directory in the PHP release is included. It keeps 34 earlier Lab icons, including 32 from the archived Lab repository. NOTICE includes its licence."
+licenses = ["ISC"]
+
+[lucide-lab.retained_artwork]
+repo = "lucide-icons/lucide-lab"
+commit = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
+sha256 = "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"

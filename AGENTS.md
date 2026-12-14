@@ -1,6 +1,6 @@
 # goblade-icon-sets
 
-Generated SVG icon sets for goblade.
+SVG icon data for Go and Goblade. The [design spec](design/SPEC.md) defines the embedding and registry contracts.
 
 This package follows the bowerbird-si [package standards](https://github.com/bowerbird-si/package-kit/blob/8b416dfc6a2a946a566c0adb7120f54e441435e9/STANDARDS.md)
 at the kit commit pinned in `kit.toml`. The skills in `.agents/skills/` teach the workflows; read the
@@ -31,11 +31,21 @@ matching one before you start:
   were written. When merging one, a maintainer may remove AI attribution from a message, keeping the original
   author and every human co-author trailer.
 
+## SVG updates
+
+- Keep the data module dependency-free. Registration and rendering belong to `goblade-icons`.
+- Treat SVGs, notices, and licence files as upstream assets. Copy them byte for byte from the pinned Rust twin.
+- Follow [Generating the sets](docs/generating.md) when refreshing artwork. Keep filenames, counts, and attribution in sync with the upstream pins.
+
 ## Layout
 
 | Path | What |
 | --- | --- |
-| `*.go` | The package `gobladeiconsets` |
+| `doc.go` | Module version and data format in package `iconsets` |
+| `heroicons/`, `lucide/`, `lucidelab/`, `phosphor/`, `tabler/`, `bootstrapicons/`, `feather/` | Standalone SVG sets |
+| `fa/` | Font Awesome Free notices and separate Solid, Regular, and Brands packages |
+| `internal/embedset/` | Shared embedded filesystem and lazy entries |
+| `sets.toml`, `license-sources/` | Upstream pins and licence provenance |
 | `docs/` | User documentation, published on oss.bowerbird.si |
 | `design/` | Specs, decisions, threat model |
 | `kit.toml` | The kit pin and settings |

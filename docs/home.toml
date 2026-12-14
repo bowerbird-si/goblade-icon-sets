@@ -1,0 +1,69 @@
+tagline = "Embedded SVG icon sets for Go and Goblade, copied byte for byte from pinned Blade icon packages."
+lead = "Use 25,947 SVGs across Heroicons, Lucide, Lucide Lab, Phosphor, Tabler, Bootstrap Icons, Feather, and Font Awesome Free. Read SVGs with io/fs or pass an imported set directly to goblade-icons."
+install = "go get github.com/bowerbird-si/goblade-icons@v0.1.0 github.com/bowerbird-si/goblade-icon-sets@v0.1.0"
+
+[[feature]]
+title = "Ten registerable packages"
+text = "Import a collection or a single Font Awesome style. Each package embeds its own SVG directory."
+
+[[feature]]
+title = "Standard library only"
+text = "The data module has zero external dependencies. Use io/fs directly when you only need the SVG bytes."
+
+[[feature]]
+title = "Pinned Blade icon names"
+text = "Use the same prefixes and icon keys as the bundled PHP files, including Heroicons style prefixes and Tabler aliases."
+
+[[feature]]
+title = "Upstream notices included"
+text = "Every set carries an embedded notice alongside its pinned artwork and licence texts."
+
+[[example]]
+title = "Register a set with goblade-icons"
+text = "Pass the exported Set value when building a registry."
+lang = "go"
+code = """
+package main
+
+import (
+	"fmt"
+
+	"github.com/bowerbird-si/goblade-icon-sets/lucide"
+	"github.com/bowerbird-si/goblade-icons"
+)
+
+func main() {
+	reg, err := icons.NewBuilder().Set(icons.MustFromPackage(lucide.Set)).Build()
+	if err != nil {
+		panic(err)
+	}
+	svg, err := reg.SVG("lucide-map-pin", "size-5", icons.NewAttributes().Decorative())
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(svg.ToHTML())
+}
+"""
+
+[[example]]
+title = "Read one Font Awesome style"
+text = "Import fa/solid for the Solid SVGs and read an embedded file with the standard library."
+lang = "go"
+code = """
+package main
+
+import (
+	"fmt"
+	"io/fs"
+
+	"github.com/bowerbird-si/goblade-icon-sets/fa/solid"
+)
+
+func main() {
+	svg, err := fs.ReadFile(solid.FS(), "house.svg")
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(string(svg))
+}
+"""

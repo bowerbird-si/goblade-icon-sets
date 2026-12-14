@@ -11,7 +11,8 @@ slug = "goblade-icon-sets"
 language = "go"
 kind = "original"
 description = "Generated SVG icon sets for goblade."
-status = "pre-release"          # pre-release until the first release, then alpha | beta | stable
+status = "alpha"
+license = "MIT AND ISC AND CC-BY-4.0"
 laravel = false
 maintenance = "active"          # active | maintenance | unmaintained
 security_sensitive = false
@@ -19,13 +20,17 @@ trust_line = false              # the maintainers' decision; shows the trust lin
 used_in_bowerbird = false       # true only when Bowerbird runs it
 
 [readme]
-listed = false                  # true once the package's listing on oss.bowerbird.si is approved; the site lists only packages with true
+listed = true                  # true once the package's listing on oss.bowerbird.si is approved; the site lists only packages with true
 scorecard_badge = false         # true once an OpenSSF Scorecard report is published
-# twin = "goblade"       # optional, for Rust and Go packages with different names
+twin = "oxblade-icon-sets"
 
-# [[readme.related]]
-# package = "oxblade-icons"
-# why = "Icon components for oxblade templates"
+[[readme.related]]
+package = "goblade-icons"
+why = "inline SVG renderer and Blade integration for these icon sets"
+
+[[readme.related]]
+package = "goblade"
+why = "Blade template engine for Go"
 
 [ci]
 services = []                   # postgres, redis, mysql: started by `kit ci` in CI

@@ -1,40 +1,62 @@
 # goblade-icon-sets
 
 <!-- kit:badges -->
-[![CI](https://img.shields.io/github/actions/workflow/status/bowerbird-si/goblade-icon-sets/ci.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=CI)](https://github.com/bowerbird-si/goblade-icon-sets/actions/workflows/ci.yml) [![status: pre-release](https://img.shields.io/badge/status-pre--release-orange?style=flat)](#status-and-licence) [![docs](https://img.shields.io/badge/docs-guide-blue?style=flat&logo=readthedocs)](https://github.com/bowerbird-si/goblade-icon-sets/blob/main/docs/index.md) [![Go 1.27](https://img.shields.io/badge/Go-1.27-blue?style=flat&logo=go)](#compatibility) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/bowerbird-si/goblade-icon-sets/ci.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=CI)](https://github.com/bowerbird-si/goblade-icon-sets/actions/workflows/ci.yml) [![status: alpha](https://img.shields.io/badge/status-alpha-orange?style=flat)](#status-and-licence) [![Go reference](https://img.shields.io/badge/pkg.go.dev-reference-blue?style=flat&logo=go)](https://pkg.go.dev/github.com/bowerbird-si/goblade-icon-sets) [![docs](https://img.shields.io/badge/docs-guide-blue?style=flat&logo=readthedocs)](https://oss.bowerbird.si/goblade-icon-sets/) [![Go 1.27](https://img.shields.io/badge/Go-1.27-blue?style=flat&logo=go)](#compatibility) [![Licence: MIT AND ISC AND CC-BY-4.0](https://img.shields.io/badge/licence-MIT%20AND%20ISC%20AND%20CC--BY--4.0-blue?style=flat)](#status-and-licence)
 <!-- /kit:badges -->
 
-Generated SVG icon sets for goblade.
+Embedded SVG icon sets for Go and Goblade, copied byte for byte from pinned PHP Blade packages.
+Import the collections you use and read their files with `io/fs`, or pass their `Set` values
+to [goblade-icons](https://github.com/bowerbird-si/goblade-icons) to render them by name.
 
-**Status:** in development, not released yet.
+| Import path suffix | Prefix | Icons |
+| --- | --- | ---: |
+| `heroicons` | `heroicon` | 1,288 |
+| `lucide` | `lucide` | 2,283 |
+| `lucidelab` | `lucidelab` | 393 |
+| `phosphor` | `phosphor` | 9,072 |
+| `tabler` | `tabler` | 7,659 |
+| `bootstrapicons` | `bi` | 2,078 |
+| `feather` | `feathericon` | 286 |
+| `fa/solid` | `fas` | 2,002 |
+| `fa/regular` | `far` | 274 |
+| `fa/brands` | `fab` | 612 |
+
+The module has zero external dependencies. Importing one Font Awesome style embeds only that style's SVGs.
+
+**Status** is alpha.
 
 ## Quick start
 
 ```sh
-go get github.com/bowerbird-si/goblade-icon-sets
+go get github.com/bowerbird-si/goblade-icon-sets@v0.1.0
 ```
 
 ```go
-package gobladeiconsets_test
+package main
 
 import (
 	"fmt"
+	"io/fs"
 
-	"github.com/bowerbird-si/goblade-icon-sets"
+	"github.com/bowerbird-si/goblade-icon-sets/heroicons"
 )
 
-// The quick start: the README shows this example, and CI runs it.
-func Example() {
-	fmt.Println(gobladeiconsets.Version != "")
-	// Output: true
+func main() {
+	svg, err := fs.ReadFile(heroicons.FS(), "o-home.svg")
+	if err != nil {
+		panic(err)
+	}
+	fmt.Println(string(svg))
 }
 ```
 
-The same code is in [`example_test.go`](example_test.go); CI compiles it, and runs it when it has an `// Output:` line.
+Run it with `go run .` to print the original Heroicons outline home SVG. CI runs the same filesystem
+lookup through the [Go example](example_test.go).
 
 ## Installation and configuration
 
-See the [guide](https://github.com/bowerbird-si/goblade-icon-sets/blob/main/docs/index.md).
+For rendering, register the set with `icons.MustFromPackage(heroicons.Set)`. See [Getting started](docs/getting-started.md)
+for a runnable renderer example and Blade setup, and [The sets](docs/sets.md) for sources, licences, and key conventions.
 
 ## Compatibility
 
@@ -45,10 +67,15 @@ See the [guide](https://github.com/bowerbird-si/goblade-icon-sets/blob/main/docs
 <!-- /kit:compatibility -->
 
 <!-- kit:counts -->
-2 tests (counted by `kit readme`)
+3 tests (counted by `kit readme`)
 <!-- /kit:counts -->
 
 <!-- kit:related -->
+## Related packages
+
+- [`oxblade-icon-sets`](https://github.com/bowerbird-si/oxblade-icon-sets) ([docs](https://oss.bowerbird.si/oxblade-icon-sets/)): the Rust version of this package.
+- [`goblade-icons`](https://github.com/bowerbird-si/goblade-icons): inline SVG renderer and Blade integration for these icon sets.
+- [`goblade`](https://github.com/bowerbird-si/goblade) ([docs](https://oss.bowerbird.si/goblade/)): blade template engine for Go.
 <!-- /kit:related -->
 
 ## Contributing
@@ -60,12 +87,12 @@ sure, open an issue first.
 
 ## Credits
 
-Built for Go.
+The collections carry their original upstream artwork attribution and the notices from the pinned PHP wrappers. [Source pins](sets.toml) · [Third-party notices](NOTICE)
 
 ## Status and licence
 
 Maintenance status: active.
 
 <!-- kit:licence -->
-Licence: [MIT](LICENSE).
+Licence: `MIT AND ISC AND CC-BY-4.0`. The [MIT licence](LICENSE) covers the code. See [NOTICE](NOTICE) and [LICENSES/](LICENSES/) for bundled data.
 <!-- /kit:licence -->
