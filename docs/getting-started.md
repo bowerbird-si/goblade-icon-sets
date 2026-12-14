@@ -27,7 +27,7 @@ func main() {
 	if err != nil {
 		panic(err)
 	}
-	icon, err := reg.SVG("heroicon-o-home", "size-6", icons.NewAttributes().Decorative())
+	icon, err := reg.SVG("heroicon-o-home", "size-6", icons.Attributes{})
 	if err != nil {
 		panic(err)
 	}
@@ -35,15 +35,15 @@ func main() {
 }
 ```
 
-The renderer prints the outline home SVG with `aria-hidden="true"` and `class="size-6"`. Use `FromPackage` to handle unsupported data formats as errors. Use `MustFromPackage` for known packages at application startup.
+The renderer prints the outline home SVG with `class="size-6"` (Heroicons artwork already includes `aria-hidden="true"`). Use `FromPackage` to handle unsupported data formats as errors. Use `MustFromPackage` for known packages at application startup.
 
 ## Use the same registry in Blade
 
 Create your Goblade environment with `goblade.NewEnvironment(blade.Extensions(reg)...)`. Import `blade` from `github.com/bowerbird-si/goblade-icons/blade`. Then use the registered prefix in templates:
 
 ```blade
-<x-heroicon-o-home class="size-6" aria-hidden="true" />
-{{ svg('heroicon-o-home', 'size-6', {'aria-hidden': 'true'}) }}
+<x-heroicon-o-home class="size-6" />
+{{ svg('heroicon-o-home', 'size-6') }}
 ```
 
 Add more sets with another `Set` call on the builder. Find import paths and naming conventions in [The sets](sets.md), or open the [Cookbook](cookbook.md) for fallbacks and licence notices.

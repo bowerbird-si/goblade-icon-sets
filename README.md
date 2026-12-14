@@ -87,7 +87,15 @@ sure, open an issue first.
 
 ## Credits
 
-The collections carry their original upstream artwork attribution and the notices from the pinned PHP wrappers. [Source pins](sets.toml) · [Third-party notices](NOTICE)
+- [Heroicons](https://github.com/tailwindlabs/heroicons) by Tailwind Labs (MIT), through [blade-ui-kit/blade-heroicons](https://github.com/driesvints/blade-heroicons) (MIT).
+- [Lucide](https://github.com/lucide-icons/lucide) and [Lucide Lab](https://github.com/lucide-icons/lucide-lab) (ISC, with MIT for icons derived from Feather), through [mallardduck/blade-lucide-icons](https://github.com/mallardduck/blade-lucide-icons) (MIT).
+- [Phosphor](https://github.com/phosphor-icons/core) by Phosphor Icons (MIT), through [codeat3/blade-phosphor-icons](https://github.com/codeat3/blade-phosphor-icons) (MIT).
+- [Tabler Icons](https://github.com/tabler/tabler-icons) (MIT), through [secondnetwork/blade-tabler-icons](https://github.com/secondnetwork/blade-tabler-icons) (MIT).
+- [Bootstrap Icons](https://github.com/twbs/icons) (MIT), through [davidhsianturi/blade-bootstrap-icons](https://github.com/davidhsianturi/blade-bootstrap-icons) (MIT).
+- [Feather](https://github.com/feathericons/feather) (MIT), through [brunocfalcao/blade-feather-icons](https://github.com/brunocfalcao/blade-feather-icons) (MIT).
+- [Font Awesome Free](https://github.com/FortAwesome/Font-Awesome) by Fonticons, Inc. (CC BY 4.0 for the icons), through [owenvoke/blade-fontawesome](https://github.com/owenvoke/blade-fontawesome) (MIT).
+
+Full upstream notices and licence texts ship in [NOTICE](NOTICE), [LICENSES/](LICENSES/), and each set package (`<set>/NOTICE` and `<set>/LICENSES/`). Pinned commits and checksums are recorded in [sets.toml](sets.toml).
 
 ## Status and licence
 
