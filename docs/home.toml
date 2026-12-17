@@ -1,6 +1,6 @@
 tagline = "Embedded SVG icon sets for Go and Goblade, copied byte for byte from pinned Blade icon packages."
 lead = "Use 25,947 SVGs across Heroicons, Lucide, Lucide Lab, Phosphor, Tabler, Bootstrap Icons, Feather, and Font Awesome Free. Read SVGs with io/fs or pass an imported set directly to goblade-icons."
-install = "go get github.com/bowerbird-si/goblade-icons@v0.1.0 github.com/bowerbird-si/goblade-icon-sets@v0.1.0"
+install = "go get github.com/bowerbird-si/goblade-icons@v0.2.0 github.com/bowerbird-si/goblade-icon-sets@v0.2.0"
 
 [[feature]]
 title = "Ten registerable packages"

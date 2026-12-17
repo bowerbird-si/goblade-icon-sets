@@ -3,7 +3,7 @@
 package iconsets
 
 // Version is the version of the icon sets module.
-const Version = "0.1.0"
+const Version = "0.2.0"
 
 // Format is the static set data format understood by goblade-icons.
 const Format = 1

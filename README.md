@@ -28,7 +28,7 @@ The module has zero external dependencies. Importing one Font Awesome style embe
 ## Quick start
 
 ```sh
-go get github.com/bowerbird-si/goblade-icon-sets@v0.1.0
+go get github.com/bowerbird-si/goblade-icon-sets@v0.2.0
 ```
 
 ```go

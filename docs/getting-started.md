@@ -5,7 +5,7 @@ Install goblade-icon-sets, register Heroicons with goblade-icons, and render a d
 You need Go 1.27 or later. Run this in your application module:
 
 ```sh
-go get github.com/bowerbird-si/goblade-icon-sets@v0.1.0 github.com/bowerbird-si/goblade-icons@v0.1.0
+go get github.com/bowerbird-si/goblade-icon-sets@v0.2.0 github.com/bowerbird-si/goblade-icons@v0.2.0
 ```
 
 Save this as `main.go` and run `go run .`:
