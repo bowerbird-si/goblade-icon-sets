@@ -2,7 +2,7 @@
 
 SVG icon data for Go and Goblade. The [design spec](design/SPEC.md) defines the embedding and registry contracts.
 
-This package follows the bowerbird-si [package standards](https://github.com/bowerbird-si/package-kit/blob/62b7940cd78680f24d5d96e5f58a3fd860b00ba8/STANDARDS.md)
+This package follows the bowerbird-si [package standards](https://github.com/bowerbird-si/package-kit/blob/01971d3af8faa5b8640f001c40e07d41840d1799/STANDARDS.md)
 at the kit commit pinned in `kit.toml`. The skills in `.agents/skills/` teach the workflows; read the
 matching one before you start:
 
